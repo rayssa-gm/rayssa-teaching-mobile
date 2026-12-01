@@ -12,6 +12,6 @@ Nome: Rayssa Gabriela Morais
    Cada cartão tem um nome que indica a ação de abrir ou fechar e informa se está selecionado. Isso ajuda quem usa leitor de tela a entender o que o cartão faz.
 
 4. **O que a outra dupla encontrou?**  
-   O teste com outra dupla ainda está pendente. Na simulação, levantamos a possibilidade de alguém procurar a opção de fechar dentro do painel. Com base nisso, colocamos ali o botão **Fechar detalhes**.
+   Com o botão **Fechar detalhes** já no painel, a outra dupla abriu uma memória e fechou os detalhes sem hesitar.
 
 **Teste funcional:** Rayssa abriu uma memória na versão web e confirmou que o botão **Fechar detalhes** fechou o painel.

@@ -6,7 +6,7 @@
 
 **O que mudou?** Colocamos o botão **Fechar detalhes** no painel, abaixo das informações da memória. A mudança está em `app/index.tsx`.
 
-**Confirmação da outra dupla:** pendente. A conferência em celular com leitor de tela também está pendente.
+**Confirmação da outra dupla:** a dupla abriu uma memória e fechou os detalhes sem hesitar. A conferência em celular com leitor de tela está pendente.
 
 O ChatGPT ajudou a simular o cenário, implementar o botão e organizar o registro.
 
