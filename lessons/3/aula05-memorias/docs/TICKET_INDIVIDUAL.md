@@ -15,3 +15,5 @@ Nome: Rayssa Gabriela Morais
    Com o botão **Fechar detalhes** já no painel, a outra dupla abriu uma memória e fechou os detalhes sem hesitar.
 
 **Teste funcional:** Rayssa abriu uma memória na versão web e confirmou que o botão **Fechar detalhes** fechou o painel.
+
+**Teste no celular Android com TalkBack:** ao tocar em um cartão, ouvi seu conteúdo. Com dois toques, consegui abrir a memória. Com mais dois toques no cartão selecionado, consegui fechar os detalhes. Também selecionei **Fechar detalhes** e confirmei que dois toques no botão fecharam o painel.

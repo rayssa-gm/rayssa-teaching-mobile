@@ -30,6 +30,8 @@ Nos aplicativos integrados, verifiquei a combinação de busca com período em E
 
 ## Entrega da equipe
 
-O teste cego da Aula 05 com outra dupla, a correção decorrente desse teste, o ticket individual, a conferência em aparelho real com leitor de tela e o envio pelo canal da turma dependem da equipe. As fichas das Aulas [06](https://thalesvalente.github.io/teaching-mobile/lessons/aula-06-navegacao-formularios/atividade.html) e [07](https://thalesvalente.github.io/teaching-mobile/lessons/aula-07-estado-filtros/atividade.html) pedem identificação e respostas da equipe. O PDF acima é o relatório automático do laboratório.
+A confirmação do envio pelo canal da turma depende da equipe. As fichas das Aulas [06](https://thalesvalente.github.io/teaching-mobile/lessons/aula-06-navegacao-formularios/atividade.html) e [07](https://thalesvalente.github.io/teaching-mobile/lessons/aula-07-estado-filtros/atividade.html) pedem identificação e respostas da equipe. O PDF acima é o relatório automático do laboratório.
 
 Uso de IA: ChatGPT/Codex auxiliou a implementação, a execução dos testes no Chromium e o registro das evidências. A revisão pessoal e a reflexão da equipe ficam para a ficha.
+
+**Complemento da Aula 05 — Memórias Quilombolas:** Rayssa confirmou que outra dupla abriu uma memória e fechou os detalhes sem hesitar. No Android com TalkBack, conferiu a leitura do cartão e o fechamento pelo cartão selecionado e pelo botão **Fechar detalhes**. Veja o [registro do teste](../lessons/3/aula05-memorias/docs/TESTE_CRUZADO.md).
