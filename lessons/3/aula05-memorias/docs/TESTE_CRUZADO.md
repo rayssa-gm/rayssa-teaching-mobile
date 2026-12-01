@@ -9,3 +9,5 @@
 **Confirmação da outra dupla:** pendente. A conferência em celular com leitor de tela também está pendente.
 
 O ChatGPT ajudou a simular o cenário, implementar o botão e organizar o registro.
+
+**Teste funcional:** Rayssa abriu uma memória na versão web e confirmou que o botão **Fechar detalhes** fechou o painel.

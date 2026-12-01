@@ -13,3 +13,5 @@ Nome: Rayssa Gabriela Morais
 
 4. **O que a outra dupla encontrou?**  
    O teste com outra dupla ainda está pendente. Na simulação, levantamos a possibilidade de alguém procurar a opção de fechar dentro do painel. Com base nisso, colocamos ali o botão **Fechar detalhes**.
+
+**Teste funcional:** Rayssa abriu uma memória na versão web e confirmou que o botão **Fechar detalhes** fechou o painel.
