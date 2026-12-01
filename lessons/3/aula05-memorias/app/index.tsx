@@ -1,5 +1,6 @@
+import { Link } from "expo-router";
 import { useState } from "react";
-import { ScrollView, StyleSheet, Text, View } from "react-native";
+import { Image, ScrollView, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { CartaoMemoria } from "../components/CartaoMemoria";
 import { MEMORIAS } from "../src/dominio";
@@ -16,8 +17,13 @@ export default function Index() {
     <SafeAreaView style={styles.tela}>
       <ScrollView contentContainerStyle={styles.conteudo}>
         <Text style={styles.marca}>IFMA · PROTÓTIPO DIDÁTICO</Text>
-        <Text style={styles.titulo}>Memórias Quilombolas</Text>
+        <Text accessibilityRole="header" style={styles.titulo}>Memórias Quilombolas</Text>
         <Text style={styles.introducao}>Selecione um registro fictício para visualizar seus detalhes.</Text>
+        <Image source={require("../assets/images/arquivo-didatico.png")} style={styles.ilustracao} resizeMode="cover" accessible={false} />
+        <View style={styles.menu}>
+          <Link href="/memorias" style={styles.link}>Lista e cadastro de memórias</Link>
+          <Link href="/explorar" style={styles.link}>Explorar dados e filtros</Link>
+        </View>
 
         <View style={styles.lista}>
           {MEMORIAS.map((memoria) => (
@@ -35,6 +41,7 @@ export default function Index() {
             <Text style={styles.rotulo}>MEMÓRIA SELECIONADA</Text>
             <Text style={styles.tituloDetalhes}>{memoriaSelecionada.titulo}</Text>
             <Text style={styles.texto}>{memoriaSelecionada.resumo}</Text>
+            {memoriaSelecionada.ano !== undefined && <Text style={styles.texto}>Ano: {memoriaSelecionada.ano}</Text>}
           </View>
         ) : (
           <Text style={styles.vazio}>Nenhuma memória selecionada.</Text>
@@ -47,6 +54,9 @@ export default function Index() {
 }
 
 const styles = StyleSheet.create({
+  ilustracao: { width: "100%", height: 130, borderRadius: 12, marginTop: 16 },
+  menu: { flexDirection: "row", flexWrap: "wrap", gap: 12, marginTop: 12 },
+  link: { minHeight: 48, padding: 12, color: "#166534", fontWeight: "700", textDecorationLine: "underline" },
   tela: { flex: 1, backgroundColor: "#F8FAFC" },
   conteudo: { padding: 20, paddingBottom: 36, width: "100%", maxWidth: 720, alignSelf: "center" },
   marca: { color: "#B91C1C", fontSize: 12, fontWeight: "700" },

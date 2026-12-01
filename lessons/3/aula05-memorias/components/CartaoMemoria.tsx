@@ -14,7 +14,10 @@ export function CartaoMemoria({ memoria, selecionada, aoSelecionar }: CartaoMemo
   return (
     <Pressable
       onPress={() => aoSelecionar(memoria.id)}
-      style={[styles.cartao, selecionada && styles.cartaoSelecionado]}
+      accessibilityRole="button"
+      accessibilityLabel={`${selecionada ? "Fechar" : "Conhecer"} ${memoria.titulo}. ${criarLegenda(memoria)}`}
+      accessibilityState={{ selected: selecionada }}
+      style={({ pressed }) => [styles.cartao, selecionada && styles.cartaoSelecionado, pressed && styles.pressionado]}
     >
       <Text style={styles.titulo}>{memoria.titulo}</Text>
       <Text style={styles.legenda}>{criarLegenda(memoria)}</Text>
@@ -26,7 +29,9 @@ export function CartaoMemoria({ memoria, selecionada, aoSelecionar }: CartaoMemo
 }
 
 const styles = StyleSheet.create({
+  pressionado: { opacity: 0.7 },
   cartao: {
+    minHeight: 48,
     backgroundColor: "#FFFFFF", borderColor: "#CBD5E1", borderWidth: 2,
     borderRadius: 12, padding: 16, marginBottom: 12,
   },

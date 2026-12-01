@@ -1,5 +1,10 @@
 import { Stack } from "expo-router";
+import { RegistrosProvider } from "../src/registros";
 
 export default function RootLayout() {
-  return <Stack screenOptions={{ headerShown: false }} />;
+  return (
+    <RegistrosProvider>
+      <Stack screenOptions={{ headerShown: false }} />
+    </RegistrosProvider>
+  );
 }
