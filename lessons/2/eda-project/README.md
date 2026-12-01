@@ -21,9 +21,9 @@ Ao concluir a atividade, você deverá ser capaz de:
 
 ## Tecnologias do projeto
 
-- Expo `~57.0.14`
+- Expo `~57.0.34`
 - React `19.2.3`
-- React Native `0.86.2`
+- React Native `0.86.3`
 - React Native Web `^0.21.2`
 - TypeScript `~6.0.3`
 

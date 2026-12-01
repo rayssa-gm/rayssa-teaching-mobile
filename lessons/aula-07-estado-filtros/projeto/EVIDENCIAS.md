@@ -7,12 +7,14 @@ Preencha a ficha interativa para registrar nomes e autoavaliação. Este roteiro
 | Trilha | Memórias / EDA |
 | Commit avaliado | Pendente |
 | Arquivos alterados | Pendente |
-| Nota de `npm run nota` | Pendente / 10,0 |
-| Critérios que passaram | Pendente |
-| Critérios ainda pendentes ou falhando | Pendente |
-| Dispositivo, navegador, orientação e largura | Pendente |
+| Nota de `npm run nota` | 10,0 / 10,0 (20 critérios aprovados) |
+| Critérios que passaram | A07-01 a A07-20 |
+| Critérios do avaliador ainda pendentes ou falhando | Nenhum |
+| Navegador, orientação e largura | Chromium, retrato, 390 × 844 CSS px |
 
-## Testes observados no app
+Confira o [registro das verificações no app integrado e o PDF do avaliador](../../../evidencias/README.md). A tabela abaixo fica para a conferência da equipe.
+
+## Testes a registrar pela equipe
 
 | Teste | Esperado | Observado / evidência |
 |---|---|---|

@@ -2,7 +2,7 @@
 
 Um projeto **Expo + React Native executável**, com duas coleções fictícias e quatro missões para completar. A interface foi preparada; a lógica de estado, filtros, identidade e resumo fica em `src/missoes.mjs`, inicialmente com TODOs. A entrega inicial vale **0,0 / 10,0**: abrir o projeto não concede pontos.
 
-[Missões e contratos](MISSOES.md) · [Registro de evidências](EVIDENCIAS.md) · [Ficha da equipe](../atividade.html) · [Integrar no app existente](../apoio/INTEGRAR.md)
+[Missões e contratos](MISSOES.md) · [Registro de evidências](EVIDENCIAS.md) · [Ficha da equipe](https://thalesvalente.github.io/teaching-mobile/lessons/aula-07-estado-filtros/atividade.html) · [Integrar no app existente](https://github.com/thalesvalente/teaching-mobile/blob/main/lessons/aula-07-estado-filtros/apoio/INTEGRAR.md)
 
 ## O que o aluno faz
 

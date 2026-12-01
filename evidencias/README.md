@@ -4,6 +4,8 @@ Verificação em 01/12/2026 com Node 24, Expo Web e Chromium em viewport de 390 
 
 ## Aula 04
 
+Dependências atualizadas para Expo 57.0.34 e React Native 0.86.3. Os dois miniprojetos passaram nas 21 verificações do Expo Doctor, no build Web e nos testes de interação no Chromium.
+
 - EDA, commit [`ed5b4994`](https://github.com/rayssa-gm/rayssa-teaching-mobile/commit/ed5b4994). [Todos os indicadores](aula04-eda-todos.png) e [somente atenção](aula04-eda-filtrado.png). O filtro reduziu a contagem de 3 para 2 e a remoção do filtro restaurou os 3.
 - Memórias, commit [`190db28f`](https://github.com/rayssa-gm/rayssa-teaching-mobile/commit/190db28f). [Cartão selecionado](aula04-memorias-selecao.png). O toque abriu os detalhes com o ano e um novo acionamento desfez a seleção.
 
