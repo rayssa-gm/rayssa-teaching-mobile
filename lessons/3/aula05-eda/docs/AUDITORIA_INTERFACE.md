@@ -1,24 +1,12 @@
 # M1 — Scanner de Barreiras
 
-**Regra:** durante os primeiros 60 segundos, não altere o código. Use o app.
+Inspeção técnica da versão inicial da Aula 05 e comparação com as capturas no Chromium. [Evidências antes/depois](../../../../evidencias/README.md)
 
-| # | Barreira observada | Evidência concreta | Quem pode ser prejudicado? | Prioridade |
-|---|---|---|---|---|
-| 1 |  |  |  | alta / média / baixa |
-| 2 |  |  |  | alta / média / baixa |
-| 3 |  |  |  | alta / média / baixa |
-| 4 |  |  |  | alta / média / baixa |
+| # | Barreira observada | Evidência | Quem pode ser prejudicado | Prioridade |
+| --- | --- | --- | --- | --- |
+| 1 | Filtro sem papel e nome explícitos | O Pressable tinha onPress e estilo, sem propriedades de acessibilidade. | Quem usa leitor de tela | Alta |
+| 2 | Filtro sem feedback durante o toque | O estilo mudava apenas conforme o filtro ativo. | Quem precisa perceber se o toque foi registrado | Alta |
+| 3 | Área acionável sem altura mínima | O botão tinha padding, mas nenhuma altura mínima declarada. | Quem tem dificuldade de precisão no toque | Alta |
+| 4 | Controles em linha sem quebra | Botão e contagem dividiam a mesma linha mesmo com pouco espaço. | Quem usa tela estreita ou fonte ampliada | Média |
 
-## Duas barreiras que vamos corrigir primeiro
-
-1. 
-2. 
-
-## Perguntas de apoio
-
-- O que parece acionável?
-- O toque dá uma resposta perceptível?
-- Algum estado importante depende só de cor?
-- O conteúdo está apertado ou sem hierarquia?
-- A ação teria um nome compreensível para um leitor de tela?
-- O alvo de toque parece pequeno?
+As primeiras correções foram explicitar o papel e o nome da ação e adicionar feedback durante o toque. O teste com outra dupla permanece pendente.
