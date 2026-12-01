@@ -1,35 +1,11 @@
-# Boss Fight — Teste Cego por Pares
+# Teste cruzado — Memórias Quilombolas
 
-## Regra dos 60 segundos
+**Simulação.** A tarefa para a outra dupla é abrir uma memória e fechar os detalhes em até 60 segundos, sem receber dicas.
 
-A dupla visitante usa a interface **sem receber explicação**. A dupla autora não pode apontar onde tocar.
+**O que pode dificultar a tarefa?** Antes, dava para fechar tocando de novo no cartão. Quem já estivesse lendo os detalhes poderia procurar a opção de fechar ali mesmo.
 
-### Visitante
+**O que mudou?** Colocamos o botão **Fechar detalhes** no painel, abaixo das informações da memória. A mudança está em `app/index.tsx`.
 
-- O que parece acionável?
-- O toque produz resposta perceptível?
-- Algum estado depende apenas de cor?
-- O texto e a hierarquia estão claros?
-- Há algo apertado, ambíguo ou difícil de tocar?
+**Confirmação da outra dupla:** pendente. A conferência em celular com leitor de tela também está pendente.
 
-**Uma barreira observada:**
-
-> 
-
-### Autores
-
-**Correção escolhida:**
-
-> 
-
-**Arquivo/trecho alterado:**
-
-> 
-
-### Confirmação do visitante
-
-Depois da correção, a tarefa ficou mais clara? `sim / parcialmente / não`
-
-Comentário curto:
-
-> 
+O ChatGPT ajudou a simular o cenário, implementar o botão e organizar o registro.

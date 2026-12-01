@@ -4,6 +4,7 @@ import { Image, ScrollView, StyleSheet, Text, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 import { CartaoMemoria } from "../components/CartaoMemoria";
 import { MEMORIAS } from "../src/dominio";
+import { Botao } from "../src/telas";
 
 export default function Index() {
   const [idSelecionada, setIdSelecionada] = useState<number | null>(null);
@@ -42,6 +43,9 @@ export default function Index() {
             <Text style={styles.tituloDetalhes}>{memoriaSelecionada.titulo}</Text>
             <Text style={styles.texto}>{memoriaSelecionada.resumo}</Text>
             {memoriaSelecionada.ano !== undefined && <Text style={styles.texto}>Ano: {memoriaSelecionada.ano}</Text>}
+            <View style={styles.acoesDetalhes}>
+              <Botao titulo="Fechar detalhes" acao={() => setIdSelecionada(null)} />
+            </View>
           </View>
         ) : (
           <Text style={styles.vazio}>Nenhuma memória selecionada.</Text>
@@ -66,6 +70,7 @@ const styles = StyleSheet.create({
   detalhes: { backgroundColor: "#166534", borderRadius: 12, marginTop: 8, padding: 18 },
   rotulo: { color: "#DCFCE7", fontSize: 12, fontWeight: "700" },
   tituloDetalhes: { color: "#FFFFFF", fontSize: 20, fontWeight: "800", marginTop: 5 },
+  acoesDetalhes: { marginTop: 12 },
   texto: { color: "#F0FDF4", fontSize: 15, lineHeight: 22, marginTop: 8 },
   vazio: { color: "#64748B", fontSize: 15, marginTop: 10, textAlign: "center" },
   aviso: { color: "#64748B", fontSize: 12, lineHeight: 18, marginTop: 20, textAlign: "center" },

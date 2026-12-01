@@ -1,19 +1,15 @@
-# Ticket individual — Aula 5
+# Ticket individual — Aula 05
 
-Nome: ______________________________
+Nome: Rayssa Gabriela Morais
 
-1. Qual barreira sua dupla encontrou **antes** de editar o código?
+1. **Qual barreira apareceu na versão inicial?**  
+   Na versão inicial, o cartão só mudava de aparência depois de abrir a memória. Durante o toque, faltava um retorno visual imediato.
 
-> 
+2. **O que mudou no layout?**  
+   A introdução e a imagem ficaram acima dos cartões. Assim, dá para distinguir a apresentação do projeto da lista de memórias.
 
-2. Cite uma decisão de layout e diga o que ela melhorou.
+3. **O que mudou na acessibilidade?**  
+   Cada cartão tem um nome que indica a ação de abrir ou fechar e informa se está selecionado. Isso ajuda quem usa leitor de tela a entender o que o cartão faz.
 
-> 
-
-3. Cite uma decisão de acessibilidade/interação e diga quem se beneficia.
-
-> 
-
-4. O que a outra dupla encontrou que vocês não tinham percebido?
-
-> 
+4. **O que a outra dupla encontrou?**  
+   O teste com outra dupla ainda está pendente. Na simulação, levantamos a possibilidade de alguém procurar a opção de fechar dentro do painel. Com base nisso, colocamos ali o botão **Fechar detalhes**.
