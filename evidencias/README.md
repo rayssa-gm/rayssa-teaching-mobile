@@ -30,7 +30,9 @@ Nos aplicativos integrados, verifiquei a combinação de busca com período em E
 
 ## Entrega da equipe
 
-A confirmação do envio pelo canal da turma depende da equipe. As fichas das Aulas [06](https://thalesvalente.github.io/teaching-mobile/lessons/aula-06-navegacao-formularios/atividade.html) e [07](https://thalesvalente.github.io/teaching-mobile/lessons/aula-07-estado-filtros/atividade.html) pedem identificação e respostas da equipe. O PDF acima é o relatório automático do laboratório.
+Em 02/12/2026, Rayssa confirmou que a orientação do professor era escolher apenas uma trilha e entregar pelo GitHub. A equipe escolheu **Memórias Quilombolas**. EDA é material complementar, sem exigência de teste cruzado ou ticket individual para esta entrega.
+
+As fichas estão disponíveis no repositório: [Aula 06](aula06-ficha-da-equipe.pdf) e [Aula 07](aula07-ficha-da-equipe.pdf). Conforme a orientação relatada, não é necessário envio separado pelo canal da turma. O relatório automático do laboratório está na seção Aula 07.
 
 Uso de IA: ChatGPT/Codex auxiliou a implementação, a execução dos testes no Chromium e o registro das evidências. A revisão pessoal e a reflexão da equipe ficam para a ficha.
 
