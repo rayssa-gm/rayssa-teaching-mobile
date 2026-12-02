@@ -1,35 +1,15 @@
-# Boss Fight — Teste Cego por Pares
+# Teste cruzado — EDA
 
-## Regra dos 60 segundos
+## Inspeção técnica registrada
 
-A dupla visitante usa a interface **sem receber explicação**. A dupla autora não pode apontar onde tocar.
+A auditoria identificou ausência de nome e papel acessíveis no filtro, falta de feedback durante o toque e ausência de altura mínima declarada.
 
-### Visitante
+Correções: nome e papel acessíveis, feedback de toque e área acionável adequada. Consulte [auditoria](AUDITORIA_INTERFACE.md) e [capturas](EVIDENCIA_ANTES_DEPOIS.md).
 
-- O que parece acionável?
-- O toque produz resposta perceptível?
-- Algum estado depende apenas de cor?
-- O texto e a hierarquia estão claros?
-- Há algo apertado, ambíguo ou difícil de tocar?
+Na verificação em Chromium, o controle respondeu ao Enter e apresentou altura de pelo menos 48 pixels CSS. Os comandos de conferência e contraste foram aprovados conforme [registro](../../../../evidencias/README.md).
 
-**Uma barreira observada:**
+## Teste por outra dupla
 
-> 
+Roteiro: sem orientação, pedir à dupla que ative e desative o filtro em até 60 segundos, observe a contagem e relate uma barreira. Registrar a correção e pedir nova tentativa.
 
-### Autores
-
-**Correção escolhida:**
-
-> 
-
-**Arquivo/trecho alterado:**
-
-> 
-
-### Confirmação do visitante
-
-Depois da correção, a tarefa ficou mais clara? `sim / parcialmente / não`
-
-Comentário curto:
-
-> 
+Não há confirmação de execução por outra dupla na trilha EDA. O teste técnico não substitui essa confirmação. A trilha Memórias possui registro separado de teste cruzado.
