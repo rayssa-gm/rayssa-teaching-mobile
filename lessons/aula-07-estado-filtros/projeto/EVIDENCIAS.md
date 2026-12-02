@@ -1,46 +1,29 @@
 # Evidências — Aula 07
 
-Preencha a ficha interativa para registrar nomes e autoavaliação. Este roteiro pode ficar no repositório **sem dados pessoais**; guarde documentos identificados apenas no canal privado de entrega.
+Trilhas Memórias e EDA. Verificação registrada em 01/12/2026, Chromium, retrato, 390 × 844 CSS px.
 
-| Informação | Registro da equipe |
+- Avaliador: 20/20 critérios, 10,0/10,0, A07-01 a A07-20.
+- Typecheck e exportação Expo Web: aprovados conforme registro.
+- Código: `src/missoes.mjs` e integração nos aplicativos da Aula 05–07.
+- [Relatório do avaliador](../../../evidencias/aula07-relatorio-do-avaliador.pdf) e [registro de testes](../../../evidencias/README.md).
+
+| Cenário | Resultado registrado |
 |---|---|
-| Trilha | Memórias / EDA |
-| Commit avaliado | Pendente |
-| Arquivos alterados | Pendente |
-| Nota de `npm run nota` | 10,0 / 10,0 (20 critérios aprovados) |
-| Critérios que passaram | A07-01 a A07-20 |
-| Critérios do avaliador ainda pendentes ou falhando | Nenhum |
-| Navegador, orientação e largura | Chromium, retrato, 390 × 844 CSS px |
+| Busca e categoria | Combinação verificada em Memórias |
+| Período EDA | Busca combinada com período verificada |
+| Limpar | Lista restaurada |
+| Carregamento, vazio e erro | Estados distintos e recuperação verificados |
+| Detalhe e retorno | Busca preservada |
+| Cadastro de memória | Registro apareceu no painel |
+| Gráficos e cartões | 20 critérios do avaliador aprovados; capturas dos painéis disponíveis |
+| Tecnologia assistiva | TalkBack confirmado na Aula 05 de Memórias; não equivale a teste nativo do painel A07 |
 
-Confira o [registro das verificações no app integrado e o PDF do avaliador](../../../evidencias/README.md). A tabela abaixo fica para a conferência da equipe.
+## Explicação técnica
 
-## Testes a registrar pela equipe
+O filtro deriva um recorte da coleção original sem apagá-la. Isso permite combinar critérios, limpar a busca e calcular resumos sobre os mesmos dados exibidos.
 
-| Teste | Esperado | Observado / evidência |
-|---|---|---|
-| Busca e categoria | Recorte correto; coleção preservada | Não testado |
-| Período EDA | Apenas período selecionado, combinado com filtros | Não testado / não se aplica |
-| Limpar | Todos os registros reaparecem | Não testado |
-| Carregando / vazio / erro | Mensagens distintas e recuperação | Não testado |
-| Dois cartões e retorno | Detalhe correspondente; filtro preservado ao voltar | Não testado |
-| Gráfico e cartões | Mesmo recorte; unidades claras | Não testado |
-| Teclado, toque, orientação | Controles alcançáveis e texto legível | Não testado |
-| Leitor de tela disponível | Rótulos e valores compreensíveis | Não testado |
+## Limites e entrega
 
-## Explicação da equipe
+O registro não comprova todos os cenários nativos, a reflexão individual ou o envio ao canal da turma. O commit exato avaliado deve ser conferido no relatório original. A assistência de ChatGPT/Codex na implementação e nos testes Web está registrada no README de evidências. A confirmação pessoal da equipe deve permanecer autêntica.
 
-Qual mudança resolveu o problema? Por que o filtro não deve apagar a coleção?
-
-Pendente.
-
-## Uso de IA
-
-Ferramenta, tarefa, parte aproveitada, alterações humanas e verificação executada. Se não usou, registre “Não utilizada”.
-
-Pendente.
-
-## Próxima ação
-
-Registre o próximo ajuste ou teste, incluindo o que ainda não foi executado em dispositivo real.
-
-Pendente.
+[Captura EDA](../../../evidencias/aula07-eda-painel.png) · [Captura Memórias](../../../evidencias/aula07-memorias-painel.png) · [Ficha da equipe](../../../evidencias/aula07-ficha-da-equipe.pdf)
