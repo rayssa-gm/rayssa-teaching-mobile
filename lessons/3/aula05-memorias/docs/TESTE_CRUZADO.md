@@ -1,20 +1,24 @@
 # Teste cruzado — Memórias Quilombolas
 
-## Cenário de teste cego
+## Boss Fight — teste cego por pares
 
-Outra dupla deve usar a interface durante 60 segundos, sem explicações, abrir uma memória e fechar seus detalhes.
+Teste real confirmado pela equipe em 02/12/2026. Outra dupla utilizou o aplicativo sem orientação, com a tarefa de abrir uma memória e fechar os detalhes em até 60 segundos.
 
-## Barreira e correção
+| Critério | Resultado |
+|---|---|
+| Abriu uma memória | Sim |
+| Fechou os detalhes sem ajuda | Sim |
+| Concluiu em até 60 segundos | Sim |
+| Barreira observada | Nenhuma |
+| Comentário | A dupla gostou da interface e achou o aplicativo interativo. |
 
-Na simulação, identificou-se que uma pessoa lendo os detalhes poderia procurar uma opção de fechamento no próprio painel, em vez de voltar ao cartão selecionado. Foi acrescentado o botão **Fechar detalhes** em `app/index.tsx`.
+## Barreira identificada anteriormente e melhoria
 
-## Verificações realizadas
+Na simulação anterior, identificou-se que uma pessoa lendo os detalhes poderia procurar uma opção de fechamento no próprio painel. Foi acrescentado o botão **Fechar detalhes** em `app/index.tsx`. O teste real validou a interface já corrigida. Não foi identificada nova barreira que exigisse alteração após o teste.
 
-- Web: Rayssa abriu uma memória e confirmou o fechamento pelo botão.
-- Android com TalkBack: Rayssa ouviu o conteúdo do cartão, abriu a memória com dois toques, fechou pelo cartão selecionado e também pelo botão Fechar detalhes.
+## Verificações complementares
 
-## Confirmação por pares
+- Web: abertura de memória e fechamento pelo botão confirmados por Rayssa.
+- Android com TalkBack: leitura do cartão, abertura com dois toques e fechamento pelo cartão selecionado ou pelo botão Fechar detalhes confirmados por Rayssa.
 
-O registro anterior mencionava uma dupla, mas também identificava o cenário como simulação. Não há confirmação inequívoca de que outra dupla executou o teste cego de 60 segundos antes e depois da correção. A simulação e os testes funcionais não substituem essa etapa.
-
-A assistência de ChatGPT na simulação, implementação e documentação está registrada em [LOG_IA.md](LOG_IA.md).
+O teste real ocorreu após a melhoria; não há registro de teste por pares anterior à correção. A simulação anterior permanece identificada como tal.
