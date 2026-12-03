@@ -1,15 +1,20 @@
 # Teste cruzado — Memórias Quilombolas
 
-**Simulação.** A tarefa para a outra dupla é abrir uma memória e fechar os detalhes em até 60 segundos, sem receber dicas.
+## Cenário de teste cego
 
-**O que pode dificultar a tarefa?** Antes, dava para fechar tocando de novo no cartão. Quem já estivesse lendo os detalhes poderia procurar a opção de fechar ali mesmo.
+Outra dupla deve usar a interface durante 60 segundos, sem explicações, abrir uma memória e fechar seus detalhes.
 
-**O que mudou?** Colocamos o botão **Fechar detalhes** no painel, abaixo das informações da memória. A mudança está em `app/index.tsx`.
+## Barreira e correção
 
-**Confirmação da outra dupla:** a dupla abriu uma memória e fechou os detalhes sem hesitar.
+Na simulação, identificou-se que uma pessoa lendo os detalhes poderia procurar uma opção de fechamento no próprio painel, em vez de voltar ao cartão selecionado. Foi acrescentado o botão **Fechar detalhes** em `app/index.tsx`.
 
-O ChatGPT ajudou a simular o cenário, implementar o botão e organizar o registro.
+## Verificações realizadas
 
-**Teste funcional:** Rayssa abriu uma memória na versão web e confirmou que o botão **Fechar detalhes** fechou o painel.
+- Web: Rayssa abriu uma memória e confirmou o fechamento pelo botão.
+- Android com TalkBack: Rayssa ouviu o conteúdo do cartão, abriu a memória com dois toques, fechou pelo cartão selecionado e também pelo botão Fechar detalhes.
 
-**Teste no celular Android com TalkBack:** ao tocar em um cartão, ouvi seu conteúdo. Com dois toques, consegui abrir a memória. Com mais dois toques no cartão selecionado, consegui fechar os detalhes. Também selecionei **Fechar detalhes** e confirmei que dois toques no botão fecharam o painel.
+## Confirmação por pares
+
+O registro anterior mencionava uma dupla, mas também identificava o cenário como simulação. Não há confirmação inequívoca de que outra dupla executou o teste cego de 60 segundos antes e depois da correção. A simulação e os testes funcionais não substituem essa etapa.
+
+A assistência de ChatGPT na simulação, implementação e documentação está registrada em [LOG_IA.md](LOG_IA.md).
