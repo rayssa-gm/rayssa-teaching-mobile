@@ -36,4 +36,4 @@ As fichas estão disponíveis no repositório: [Aula 06](aula06-ficha-da-equipe.
 
 Uso de IA: ChatGPT/Codex auxiliou a implementação, a execução dos testes no Chromium e o registro das evidências. A revisão pessoal e a reflexão da equipe ficam para a ficha.
 
-**Complemento da Aula 05 — Memórias Quilombolas:** Rayssa confirmou que outra dupla abriu uma memória e fechou os detalhes sem hesitar. No Android com TalkBack, conferiu a leitura do cartão e o fechamento pelo cartão selecionado e pelo botão **Fechar detalhes**. Veja o [registro do teste](../lessons/3/aula05-memorias/docs/TESTE_CRUZADO.md).
+**Complemento da Aula 05 — Memórias Quilombolas:** O cenário de teste cruzado foi simulado; a execução por outra dupla durante 60 segundos não está confirmada. O botão Fechar detalhes foi implementado e testado na Web. No Android com TalkBack, conferiu a leitura do cartão e o fechamento pelo cartão selecionado e pelo botão **Fechar detalhes**. Veja o [registro do teste](../lessons/3/aula05-memorias/docs/TESTE_CRUZADO.md).
