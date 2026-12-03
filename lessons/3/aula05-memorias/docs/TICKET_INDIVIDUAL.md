@@ -12,7 +12,7 @@ Nome: Rayssa Gabriela Morais
    Cada cartão tem um nome que indica a ação de abrir ou fechar e informa se está selecionado. Isso ajuda quem usa leitor de tela a entender o que o cartão faz.
 
 4. **O que a outra dupla encontrou?**  
-   Na simulação, identificamos que seria mais fácil fechar os detalhes pelo próprio painel. Foi acrescentado o botão **Fechar detalhes**, cujo funcionamento conferi na Web e com TalkBack. A observação de outra dupla ainda precisa de confirmação.
+   Na simulação, identificamos que seria mais fácil fechar os detalhes pelo próprio painel. Foi acrescentado o botão **Fechar detalhes**, cujo funcionamento conferi na Web e com TalkBack. No teste cego real, a outra dupla conseguiu abrir e fechar os detalhes em até 60 segundos, sem dificuldades. Gostou da interface e achou o aplicativo interativo.
 
 **Teste funcional:** Rayssa abriu uma memória na versão web e confirmou que o botão **Fechar detalhes** fechou o painel.
 
